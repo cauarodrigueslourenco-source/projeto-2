@@ -1,31 +1,52 @@
 @import url('https://fonts.googleapis.com/css2?family=Chelsea+Market&display=swap');
 
+*{
+margin: 0;
+padding: 0;
+
+
+}
+
+
+
 
 body{
-    background-color: gold;
-    color: darkblue;
-font-family: "Chelsea Market", system-ui;
+    background-color: rgb(78, 190, 14);
+    color:red;
+    
+    
 }
 
 .cabecalho{
-background-color: darkgreen;
+     font-family: "Chelsea Market", system-ui;
+background-color: blue;
 text-align: center;
-padding: 30px;
-font-size: 26px;
+padding: 30px
+
 }
 img{
-  width: 410px;
-  height: 410px;
+width: 80px;
+height: 80px;
 }
 main{
-    color:blue;
-    max-width:800px;
-    margin: 0 auto;
-    padding:16px;
+color: white;
+max-width: 800px;
+margin: 0 auto;
+padding: 16px;
+    }
+    article{
+display:flex;
+background-color: pink;
+align-items: center;
+padding: 24px;    
 }
-article{
-    display:flex;
-    background-color:darkgreen;
-    align-items: center;
-    padding:24px;
+button{
+background-color: blueviolet;
+color: white;
+padding: 10px;
+border-radius: 20px;
+width: 150px;
+
+
+
 }
